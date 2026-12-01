@@ -1,0 +1,4 @@
+{"id":"equal","reference":"Paris","response":"Paris"}
+{"id":"different","reference":"Paris","response":"India"}
+{"id":"substring-contradiction","reference":"Paris","response":"not Paris"}
+{"id":"case-mismatch","reference":"Paris","response":"paris"}

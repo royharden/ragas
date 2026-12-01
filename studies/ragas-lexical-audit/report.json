@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "exact_match": 0.0,
+      "id": "case-mismatch",
+      "reference": "Paris",
+      "response": "paris",
+      "string_presence": 0.0
+    },
+    {
+      "exact_match": 0.0,
+      "id": "different",
+      "reference": "Paris",
+      "response": "India",
+      "string_presence": 0.0
+    },
+    {
+      "exact_match": 1.0,
+      "id": "equal",
+      "reference": "Paris",
+      "response": "Paris",
+      "string_presence": 1.0
+    },
+    {
+      "exact_match": 0.0,
+      "id": "substring-contradiction",
+      "reference": "Paris",
+      "response": "not Paris",
+      "string_presence": 1.0
+    }
+  ],
+  "count": 4,
+  "note": "Lexical presence is not factual correctness.",
+  "upstream_commit": "298b68274234c060deacab3cf5fb52aa3a20e885"
+}
